@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <!-- The UIU CSE department look: Open Sans, slate bars, warm band, orange marks, teal links. -->
 <title>Discrete Mathematics, UIU, Fall 2026</title>
-<meta name="description" content="CSE 2213 Discrete Mathematics, section AM, Fall 2026: slides, practice problems and solutions for each topic.">
+<meta name="description" content="CSE 2213 Discrete Mathematics, section AM, Fall 2026: slides for each topic, practice problems with solutions, and previous mid-term papers.">
 <link rel="canonical" href="https://muhammad-anwarul-azim.github.io/uiu-dm-263/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Discrete Mathematics, UIU, Fall 2026">
-<meta property="og:description" content="CSE 2213 Discrete Mathematics, section AM, Fall 2026: slides, practice problems and solutions for each topic.">
+<meta property="og:description" content="CSE 2213 Discrete Mathematics, section AM, Fall 2026: slides for each topic, practice problems with solutions, and previous mid-term papers.">
 <meta property="og:url" content="https://muhammad-anwarul-azim.github.io/uiu-dm-263/">
 <meta property="og:image" content="https://muhammad-anwarul-azim.github.io/uiu-dm-263/img/preview.png">
 <meta property="og:image:width" content="1200">
@@ -83,6 +83,11 @@ img{display:block}
 .act{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
 .btn{display:inline-block;padding:6px 14px;background:var(--white);border:1px solid var(--line);border-radius:5px;font-size:15px;line-height:22px;white-space:nowrap}
 .btn:hover{border-color:var(--slate);text-decoration:none}
+.years{list-style:none;margin:0;padding:10px 24px;background:var(--band);border-radius:5px;border-left:5px solid var(--orange);columns:300px;column-gap:32px}
+.years li{display:flex;align-items:center;gap:14px;padding:6px 0;break-inside:avoid}
+.yr{flex:0 0 48px;font-size:18px;line-height:28px;font-weight:700}
+.years .act{justify-content:flex-start}
+.also{margin:10px 0 0;font-size:15px;line-height:32px}.also .chip{margin-left:6px}
 
 footer{margin:60px 0 0;background:var(--slate);color:var(--white);padding:50px 0}
 footer .cols{display:grid;grid-template-columns:1fr 1fr 1fr;gap:30px}
@@ -104,6 +109,7 @@ footer .end{margin:40px 0 0;font-size:15px;line-height:21px;color:rgba(255,255,2
   .tiles{gap:6px}.tiles a{padding:6px 12px;font-size:15px}
   .rows>li{grid-template-columns:28px minmax(0,1fr);padding:12px 16px}
   .act{grid-column:2;justify-content:flex-start;margin-top:8px}
+  .years{padding:8px 16px}.years li{gap:10px}.yr{flex-basis:44px}.years .act{margin-top:0;gap:6px}.years .btn{padding:5px 10px}
   footer .cols{grid-template-columns:1fr}
 }
 </style>
@@ -111,7 +117,7 @@ footer .end{margin:40px 0 0;font-size:15px;line-height:21px;color:rgba(255,255,2
 <body>
 <header class="bar"><div class="page">
   <div class="brand"><img src="img/uiu-logo.png" alt="" width="44" height="44"><span>United International University<small>Department of Computer Science and Engineering</small></span></div>
-  <nav class="nav" aria-label="Page"><a href="#topics">Topics</a><a href="#practice">Practice problems</a><a href="#assignments">Assignments</a></nav>
+  <nav class="nav" aria-label="Page"><a href="#topics">Topics</a><a href="#practice">Practice problems</a><a href="#previous-mid-terms">Previous mid-terms</a><a href="#assignments">Assignments</a></nav>
 </div></header>
 <div class="band"><div class="page hero">
   <h1>Discrete Mathematics</h1>
@@ -186,6 +192,18 @@ footer .end{margin:40px 0 0;font-size:15px;line-height:21px;color:rgba(255,255,2
   <li id="practice-proofs"><span class="no">05</span><div><h3>Proofs</h3><p class="sub">Twelve questions, two for each of six types of problem.</p></div><span class="act"><a class="btn" href="practice/proofs-practice.pdf" aria-label="Proofs, practice sheet">Practice sheet</a><a class="btn" href="practice/proofs-solutions.pdf" aria-label="Proofs, solutions">Solutions</a></span></li>
   <li id="mid-term-practice"><span class="no">06</span><div><h3>Mid-term practice, all topics</h3><p class="sub">Thirty questions on all five topics, from past mid-term papers and Rosen.</p></div><span class="act"><a class="btn" href="practice/mid-term-practice.pdf" aria-label="Mid-term practice, all topics, practice sheet">Practice sheet</a><a class="btn" href="practice/mid-term-practice-solutions.pdf" aria-label="Mid-term practice, all topics, solutions">Solutions</a></span></li>
 </ol>
+<h2 class="sh" id="previous-mid-terms">Previous <span style="white-space:nowrap">mid-term</span> questions</h2>
+<p class="intro">The mid-term papers of this course from earlier trimesters, from Spring 2020 to Summer 2026, as they were set. Many questions in the practice sheets above come from these papers, and their solutions are in the sheets' solution files.</p>
+<ul class="years">
+  <li><span class="yr">2026</span><span class="act"><a class="btn" href="previous-mid/spring-2026.pdf" aria-label="Spring 2026 mid-term paper">Spring</a><a class="btn" href="previous-mid/summer-2026.pdf" aria-label="Summer 2026 mid-term paper">Summer</a></span></li>
+  <li><span class="yr">2025</span><span class="act"><a class="btn" href="previous-mid/spring-2025.pdf" aria-label="Spring 2025 mid-term paper">Spring</a><a class="btn" href="previous-mid/summer-2025.pdf" aria-label="Summer 2025 mid-term paper">Summer</a><a class="btn" href="previous-mid/fall-2025.pdf" aria-label="Fall 2025 mid-term paper">Fall</a></span></li>
+  <li><span class="yr">2024</span><span class="act"><a class="btn" href="previous-mid/spring-2024.pdf" aria-label="Spring 2024 mid-term paper">Spring</a><a class="btn" href="previous-mid/summer-2024.pdf" aria-label="Summer 2024 mid-term paper">Summer</a><a class="btn" href="previous-mid/fall-2024.pdf" aria-label="Fall 2024 mid-term paper">Fall</a></span></li>
+  <li><span class="yr">2023</span><span class="act"><a class="btn" href="previous-mid/spring-2023.pdf" aria-label="Spring 2023 mid-term paper">Spring</a><a class="btn" href="previous-mid/summer-2023.pdf" aria-label="Summer 2023 mid-term paper">Summer</a><a class="btn" href="previous-mid/fall-2023.pdf" aria-label="Fall 2023 mid-term paper">Fall</a></span></li>
+  <li><span class="yr">2022</span><span class="act"><a class="btn" href="previous-mid/spring-2022.pdf" aria-label="Spring 2022 mid-term paper">Spring</a><a class="btn" href="previous-mid/summer-2022.pdf" aria-label="Summer 2022 mid-term paper">Summer</a><a class="btn" href="previous-mid/fall-2022.pdf" aria-label="Fall 2022 mid-term paper">Fall</a></span></li>
+  <li><span class="yr">2021</span><span class="act"><a class="btn" href="previous-mid/summer-2021.pdf" aria-label="Summer 2021 mid-term paper">Summer</a><a class="btn" href="previous-mid/fall-2021.pdf" aria-label="Fall 2021 mid-term paper">Fall</a></span></li>
+  <li><span class="yr">2020</span><span class="act"><a class="btn" href="previous-mid/spring-2020.pdf" aria-label="Spring 2020 mid-term paper">Spring</a><a class="btn" href="previous-mid/summer-2020.pdf" aria-label="Summer 2020 mid-term paper">Summer</a><a class="btn" href="previous-mid/fall-2020.pdf" aria-label="Fall 2020 mid-term paper">Fall</a></span></li>
+</ul>
+<p class="also">Summer 2024 also had two <span style="white-space:nowrap">mid-term</span> assignments:<a class="chip" href="previous-mid/summer-2024-assignment-1.pdf" aria-label="Summer 2024 mid-term assignment 1">Assignment 1</a><a class="chip" href="previous-mid/summer-2024-assignment-2.pdf" aria-label="Summer 2024 mid-term assignment 2">Assignment 2</a></p>
 <h2 class="sh" id="assignments">Assignments</h2>
 <ol class="rows">
   <li id="assignment-1"><span class="no">01</span><div><h3>Assignment 1</h3><p class="sub">Twenty questions on logic, quantifiers, proofs, sets and functions, two on each topic. Rosen, sections 1.1 to 2.3. Due Sunday 13 December 2026, 11:59&nbsp;pm; submit on ELMS.</p></div><span class="act"><a class="btn" href="assignments/assignment-1.pdf" aria-label="Assignment 1, PDF">PDF</a></span></li>
