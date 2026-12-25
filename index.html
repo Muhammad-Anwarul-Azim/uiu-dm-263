@@ -37,8 +37,9 @@ img{display:block}
 .brand{display:flex;align-items:center;gap:12px;color:var(--white);font-size:15px;line-height:18px;font-weight:700}
 .brand img{width:44px;height:44px;object-fit:contain}
 .brand small{display:block;font-size:15px;font-weight:400}
-.nav{display:flex;gap:4px;font-size:15px;line-height:18px}
-.nav a{color:var(--white);font-weight:500;padding:10px;border-radius:5px}.nav a:hover{background:rgba(255,255,255,.2);text-decoration:none}
+.nav{display:flex;gap:4px;margin-left:auto;font-size:15px;line-height:18px}
+.nav a{white-space:nowrap;color:var(--white);font-weight:500;padding:10px;border-radius:5px}.nav a:hover{background:rgba(255,255,255,.2);text-decoration:none}
+.play{flex:none;margin-left:-8px;padding:10px 18px;border-radius:5px;background:#F68B1F;color:#1a1208;font-size:15px;line-height:18px;font-weight:700}.play:hover{background:#ffa03f;color:#1a1208;text-decoration:none}
 
 .band{background:var(--band);padding:40px 0}
 .hero h1{font-size:44px;line-height:66px}
@@ -96,6 +97,7 @@ footer p{margin:0 0 8px;font-size:15px;line-height:21px}
 footer a{color:var(--white);font-weight:400}
 footer .end{margin:40px 0 0;font-size:15px;line-height:21px;color:rgba(255,255,255,.8)}
 
+@media(max-width:520px),(min-width:861px) and (max-width:1100px){.brand small{display:none}}
 @media(max-width:860px){
   .bar .page{min-height:56px}.nav{display:none}.brand img{width:40px;height:40px}
   .band{padding:30px 0}.hero h1{font-size:34px;line-height:46px}.hero .course{font-size:20px;line-height:30px}
@@ -118,6 +120,7 @@ footer .end{margin:40px 0 0;font-size:15px;line-height:21px;color:rgba(255,255,2
 <header class="bar"><div class="page">
   <div class="brand"><img src="img/uiu-logo.png" alt="" width="44" height="44"><span>United International University<small>Department of Computer Science and Engineering</small></span></div>
   <nav class="nav" aria-label="Page"><a href="#topics">Topics</a><a href="#practice">Practice problems</a><a href="#previous-mid-terms">Previous mid-terms</a><a href="#assignments">Assignments</a></nav>
+  <a class="play" href="games/">Games</a>
 </div></header>
 <div class="band"><div class="page hero">
   <h1>Discrete Mathematics</h1>

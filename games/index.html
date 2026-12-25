@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Discrete Mathematics games</title>
+<meta name="description" content="Nine games in three dimensions on graphs, trees and counting, for CSE 2213 Discrete Mathematics, United International University.">
+<meta name="theme-color" content="#2F4858">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Discrete Mathematics games">
+<meta property="og:description" content="Nine games in three dimensions on graphs, trees and counting, for CSE 2213 Discrete Mathematics, United International University.">
+<meta property="og:url" content="https://muhammad-anwarul-azim.github.io/uiu-dm-263/games/">
+<meta property="og:image" content="https://muhammad-anwarul-azim.github.io/uiu-dm-263/games/img/home.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Painted wooden toys on shelves, one for each game">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="../img/icon-32.png">
+<link rel="apple-touch-icon" href="../img/icon-180.png">
+<link rel="stylesheet" href="css/home.css">
+</head>
+<body class="home" data-slug="home">
+<header class="bar"><a class="icon" href="../" aria-label="Course website"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></a><h1>Discrete Mathematics games</h1></header>
+<main>
+<canvas aria-hidden="true"></canvas>
+<p class="lead">Every round that you solve paints a part of the toy of that game. Each game also has questions from past finals, with answers.</p>
+<div class="shelves">
+<section class="graphs"><h2>Graphs</h2><ul>
+<li><a href="color/" data-slug="color"><span class="toy"></span><span class="tag">Color the graph</span><span class="about">Bipartite graphs and two-coloring</span></a></li>
+<li><a href="roads/" data-slug="roads"><span class="toy"></span><span class="tag">One-way roads</span><span class="about">Strongly connected components</span></a></li>
+<li><a href="matrix/" data-slug="matrix"><span class="toy"></span><span class="tag">Graph and matrix</span><span class="about">Adjacency and incidence matrices</span></a></li>
+<li><a href="match/" data-slug="match"><span class="toy"></span><span class="tag">Match two graphs</span><span class="about">Isomorphism</span></a></li>
+<li><a href="hands/" data-slug="hands"><span class="toy"></span><span class="tag">Handshakes</span><span class="about">The handshaking theorem</span></a></li>
+</ul></section>
+<section class="pair"><h2>Trees</h2><ul>
+<li><a href="tree/" data-slug="tree"><span class="toy"></span><span class="tag">Grow the tree</span><span class="about">Binary search trees and traversals</span></a></li>
+<li><a href="stack/" data-slug="stack"><span class="toy"></span><span class="tag">Evaluate with a stack</span><span class="about">Prefix, postfix and expression trees</span></a></li>
+</ul></section>
+<section class="pair"><h2>Counting</h2><ul>
+<li><a href="pigeons/" data-slug="pigeons"><span class="toy"></span><span class="tag">Pigeonholes</span><span class="about">The pigeonhole principle</span></a></li>
+<li><a href="count/" data-slug="count"><span class="toy"></span><span class="tag">Count the choices</span><span class="about">Permutations and combinations</span></a></li>
+</ul></section>
+</div>
+<div class="forget" hidden><button class="tile" type="button" data-id="forget">Forget my solved rounds</button><p hidden>All toys lose their paint, and this browser forgets every solved round. <button class="tile" type="button" data-id="yes">Forget them</button> <button class="tile" type="button" data-id="keep">Keep them</button></p></div>
+</main>
+<script type="module" src="js/home.js"></script>
+</body>
+</html>
