@@ -90,6 +90,11 @@ img{display:block}
 .years .act{justify-content:flex-start}
 .also{margin:10px 0 0;font-size:15px;line-height:32px}.also .chip{margin-left:6px}
 
+.fold{margin:52px 0 0}
+.fold>summary{display:inline-block;list-style:none;cursor:pointer;padding:10px 22px;background:var(--slate);color:var(--white);border-radius:5px;font-size:18px;line-height:28px;font-weight:600}
+.fold>summary::-webkit-details-marker{display:none}
+.fold>summary:hover{text-decoration:underline}.fold>summary:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.fold .hide,.fold[open] .show{display:none}.fold[open] .hide{display:inline}
 footer{margin:60px 0 0;background:var(--slate);color:var(--white);padding:50px 0}
 footer .cols{display:grid;grid-template-columns:1fr 1fr 1fr;gap:30px}
 footer h3{color:var(--white);font-size:20px;line-height:24px;font-weight:600;text-decoration:underline;margin:0 0 20px}
@@ -119,7 +124,7 @@ footer .end{margin:40px 0 0;font-size:15px;line-height:21px;color:rgba(255,255,2
 <body>
 <header class="bar"><div class="page">
   <div class="brand"><img src="img/uiu-logo.png" alt="" width="44" height="44"><span>United International University<small>Department of Computer Science and Engineering</small></span></div>
-  <nav class="nav" aria-label="Page"><a href="#topics">Topics</a><a href="#practice">Practice problems</a><a href="#previous-mid-terms">Previous mid-terms</a><a href="#assignments">Assignments</a></nav>
+  <nav class="nav" aria-label="Page"><a href="#topics">Topics</a><a href="#practice">Practice problems</a><a href="#previous-finals">Previous finals</a><a href="#mid-term">Mid-term resources</a></nav>
   <a class="play" href="games/">Games</a>
 </div></header>
 <div class="band"><div class="page hero">
@@ -138,7 +143,59 @@ footer .end{margin:40px 0 0;font-size:15px;line-height:21px;color:rgba(255,255,2
   </div>
 </div></div>
 <div class="page">
-<h2 class="sh" id="topics">Topics</h2>
+<h2 class="sh" id="topics">Topics for the final</h2>
+<ol class="cards">
+  <li class="card" id="graphs">
+    <div class="hd"><span class="no">01</span><h3>Graphs</h3><span class="ref">Rosen, sections 10.1 to 10.4</span></div>
+    <p class="sub">Types of graphs, degrees and the handshaking theorem, bipartite graphs, matrices and lists, isomorphism, paths and connectivity.</p>
+    <ul class="tiles">
+      <li><a href="slides/graphs-and-trees.html"><span class="k">3D slides</span><span>Graphs and trees, with past final questions</span></a></li>
+    </ul>
+    <p class="more"><span class="k">Slides by other teachers</span><span class="who"><b>Charles Aunkan Gomes</b><a class="chip" href="https://drive.google.com/file/d/1NmUcEy033KwxThwNx9frJFUAJwZwYXxI/view?usp=sharing" aria-label="Graphs, part 1, slides by Charles Aunkan Gomes">Part 1</a><a class="chip" href="https://drive.google.com/file/d/1Nqboug8OytTRpPVee0XIiiqNqxmpud2K/view?usp=sharing" aria-label="Graphs, part 2, slides by Charles Aunkan Gomes">Part 2</a><a class="chip" href="https://drive.google.com/file/d/1Vh-lj2ilzjmUStbOYHjZg-WFYOciemNW/view?usp=sharing" aria-label="Graphs, part 3, slides by Charles Aunkan Gomes">Part 3</a></span><span class="who"><b>Minhajul Bashir</b><a class="chip" href="https://drive.google.com/file/d/1Qw-vSvIo3UHw2Mmc2JqLPVMkdIFcVi5H/view?usp=sharing" aria-label="Graphs, slides by Minhajul Bashir">Slides</a></span></p>
+  </li>
+  <li class="card" id="trees">
+    <div class="hd"><span class="no">02</span><h3>Trees</h3><span class="ref">Rosen, sections 11.1 to 11.3</span></div>
+    <p class="sub">Rooted trees and their properties, binary search trees, tree traversal and expression trees.</p>
+    <ul class="tiles">
+      <li><a href="slides/graphs-and-trees.html"><span class="k">3D slides</span><span>Graphs and trees, with past final questions</span></a></li>
+    </ul>
+    <p class="more"><span class="k">Slides by other teachers</span><span class="who"><b>Charles Aunkan Gomes</b><a class="chip" href="https://drive.google.com/file/d/10bBrAwA0fDLu2ixoNoflk_Ww_JD7i3xI/view?usp=sharing" aria-label="Trees, part 1, slides by Charles Aunkan Gomes">Part 1</a><a class="chip" href="https://drive.google.com/file/d/1StyFQf079A502Ob7YflKMeLaSvx5nKSh/view?usp=sharing" aria-label="Trees, part 2, slides by Charles Aunkan Gomes">Part 2</a></span><span class="who"><b>Minhajul Bashir</b><a class="chip" href="https://drive.google.com/file/d/1TkiQ_7oWJpW-EfbRDCDelPaVYtaIjYcH/view?usp=sharing" aria-label="Trees, slides by Minhajul Bashir">Slides</a></span></p>
+  </li>
+  <li class="card" id="counting">
+    <div class="hd"><span class="no">03</span><h3>Counting</h3><span class="ref">Rosen, sections 6.1 to 6.3</span></div>
+    <p class="sub">The product rule and the sum rule, the pigeonhole principle, permutations and combinations.</p>
+    <ul class="tiles">
+      <li><a href="slides/counting.html"><span class="k">3D slides</span><span>Counting, with past final questions</span></a></li>
+    </ul>
+    <p class="more"><span class="k">Slides by other teachers</span><span class="who"><b>Charles Aunkan Gomes</b><a class="chip" href="https://drive.google.com/file/d/1-P8vQWvbFBWHkWe-si7e0YztQA2w3iUn/view?usp=sharing" aria-label="Counting, part 1, slides by Charles Aunkan Gomes">Part 1</a><a class="chip" href="https://drive.google.com/file/d/1NIzG4nrBWZoBvW5HVfFcs0pc5HAN2E-j/view?usp=sharing" aria-label="Counting, part 2, slides by Charles Aunkan Gomes">Part 2</a><a class="chip" href="https://drive.google.com/file/d/1u4mb8s0NkJ9pCQZvUigalV-ainymK0Qe/view?usp=sharing" aria-label="Counting, part 3, slides by Charles Aunkan Gomes">Part 3</a></span><span class="who"><b>Minhajul Bashir</b><a class="chip" href="https://drive.google.com/file/d/1EdUJQvo_-FNKz7NYGZG8Ky86w7pQpFs4/view?usp=sharing" aria-label="Counting, slides by Minhajul Bashir">Slides</a></span></p>
+  </li>
+  <li class="card" id="induction">
+    <div class="hd"><span class="no">04</span><h3>Mathematical induction</h3><span class="ref">Rosen, section 5.1</span></div>
+    <p class="sub">The base case and the inductive step, with proofs of summation formulas and of divisibility.</p>
+    <p class="more"><span class="k">Slides by other teachers</span><span class="who"><b>Minhajul Bashir</b><a class="chip" href="https://drive.google.com/file/d/10h0WnePtOUtqdJfHyo_OYrJdubzU16VE/view?usp=sharing" aria-label="Mathematical induction, slides by Minhajul Bashir">Slides</a></span></p>
+  </li>
+</ol>
+<p class="soon">Recurrence relations will be added here as the term goes on.</p>
+<h2 class="sh" id="practice">Practice problems</h2>
+<p class="intro">The questions come from past final papers of this course. The solutions are in a separate file, so that you can try each question first.</p>
+<ol class="rows">
+  <li id="practice-graphs"><span class="no">01</span><div><h3>Graphs</h3><p class="sub">Eighteen questions, three for each of six types of problem.</p></div><span class="act"><a class="btn" href="practice/graphs-practice.pdf" aria-label="Graphs, practice sheet">Practice sheet</a><a class="btn" href="practice/graphs-solutions.pdf" aria-label="Graphs, solutions">Solutions</a></span></li>
+</ol>
+<h2 class="sh" id="previous-finals">Previous final questions</h2>
+<p class="intro">The final papers of this course from earlier trimesters, from Spring 2020 to Summer 2026, as they were set. The 3D slides solve the questions on counting, graphs and trees from Summer 2024 onward.</p>
+<ul class="years">
+  <li><span class="yr">2026</span><span class="act"><a class="btn" href="previous-final/spring-2026.pdf" aria-label="Spring 2026 final paper">Spring</a><a class="btn" href="previous-final/summer-2026.pdf" aria-label="Summer 2026 final paper">Summer</a></span></li>
+  <li><span class="yr">2025</span><span class="act"><a class="btn" href="previous-final/spring-2025.pdf" aria-label="Spring 2025 final paper">Spring</a><a class="btn" href="previous-final/summer-2025.pdf" aria-label="Summer 2025 final paper">Summer</a><a class="btn" href="previous-final/fall-2025.pdf" aria-label="Fall 2025 final paper">Fall</a></span></li>
+  <li><span class="yr">2024</span><span class="act"><a class="btn" href="previous-final/spring-2024.pdf" aria-label="Spring 2024 final paper">Spring</a><a class="btn" href="previous-final/summer-2024.pdf" aria-label="Summer 2024 final paper">Summer</a><a class="btn" href="previous-final/fall-2024.pdf" aria-label="Fall 2024 final paper">Fall</a></span></li>
+  <li><span class="yr">2023</span><span class="act"><a class="btn" href="previous-final/spring-2023.pdf" aria-label="Spring 2023 final paper">Spring</a><a class="btn" href="previous-final/summer-2023.pdf" aria-label="Summer 2023 final paper">Summer</a><a class="btn" href="previous-final/fall-2023.pdf" aria-label="Fall 2023 final paper">Fall</a></span></li>
+  <li><span class="yr">2022</span><span class="act"><a class="btn" href="previous-final/spring-2022.pdf" aria-label="Spring 2022 final paper">Spring</a><a class="btn" href="previous-final/summer-2022.pdf" aria-label="Summer 2022 final paper">Summer</a><a class="btn" href="previous-final/fall-2022.pdf" aria-label="Fall 2022 final paper">Fall</a></span></li>
+  <li><span class="yr">2021</span><span class="act"><a class="btn" href="previous-final/spring-2021.pdf" aria-label="Spring 2021 final paper">Spring</a><a class="btn" href="previous-final/summer-2021.pdf" aria-label="Summer 2021 final paper">Summer</a><a class="btn" href="previous-final/fall-2021.pdf" aria-label="Fall 2021 final paper">Fall</a></span></li>
+  <li><span class="yr">2020</span><span class="act"><a class="btn" href="previous-final/spring-2020.pdf" aria-label="Spring 2020 final paper">Spring</a><a class="btn" href="previous-final/summer-2020.pdf" aria-label="Summer 2020 final paper">Summer</a><a class="btn" href="previous-final/fall-2020.pdf" aria-label="Fall 2020 final paper">Fall</a></span></li>
+</ul>
+<p class="also">Fall 2023 also had a makeup final:<a class="chip" href="previous-final/fall-2023-makeup.pdf" aria-label="Fall 2023 makeup final paper">Makeup paper</a></p>
+<details class="fold" id="mid-term">
+<summary><span class="show">Show mid-term resources</span><span class="hide">Hide mid-term resources</span></summary>
+<h2 class="sh" id="mid-term-topics">Topics for the <span style="white-space:nowrap">mid-term</span></h2>
 <ol class="cards">
   <li class="card" id="propositional-logic">
     <div class="hd"><span class="no">01</span><h3>Propositional logic</h3><span class="ref">Rosen, sections 1.1 to 1.3</span></div>
@@ -184,8 +241,7 @@ footer .end{margin:40px 0 0;font-size:15px;line-height:21px;color:rgba(255,255,2
     <p class="more"><span class="k">Slides by other teachers</span><span class="who"><b>Charles Aunkan Gomes</b><a class="chip" href="https://drive.google.com/file/d/1BC0jHj-Bb20TeWaUUimf_Df56jMYm7SX/view?usp=sharing" aria-label="Proofs, slides, slides by Charles Aunkan Gomes">Slides</a></span><span class="who"><b>Minhajul Bashir</b><a class="chip" href="https://drive.google.com/file/d/1hY0uAiCvqhdGLkPNYoRDUbRXXGtH0unS/view?usp=sharing" aria-label="Proofs, slides, slides by Minhajul Bashir">Slides</a></span></p>
   </li>
 </ol>
-<p class="soon">The topics after the mid-term, counting, recurrence relations, graphs and trees, will be added here as the term goes on.</p>
-<h2 class="sh" id="practice">Practice problems</h2>
+<h2 class="sh" id="mid-term-problems"><span style="white-space:nowrap">Mid-term</span> practice problems</h2>
 <p class="intro">Each sheet collects questions from past mid-term papers of this course. The solutions are in a separate file, so that you can try each question first.</p>
 <ol class="rows">
   <li id="practice-propositional-logic"><span class="no">01</span><div><h3>Propositional logic</h3><p class="sub">Forty-eight questions in five groups: translation, converse and contrapositive, truth tables, equivalence by the laws of logic, and tautology and contradiction.</p></div><span class="act"><a class="btn" href="practice/propositional-logic-practice.pdf" aria-label="Propositional logic, practice sheet">Practice sheet</a><a class="btn" href="practice/propositional-logic-solutions.pdf" aria-label="Propositional logic, solutions">Solutions</a></span></li>
@@ -211,6 +267,7 @@ footer .end{margin:40px 0 0;font-size:15px;line-height:21px;color:rgba(255,255,2
 <ol class="rows">
   <li id="assignment-1"><span class="no">01</span><div><h3>Assignment 1</h3><p class="sub">Twenty questions on logic, quantifiers, proofs, sets and functions, two on each topic. Rosen, sections 1.1 to 2.3. Due Sunday 13 December 2026, 11:59&nbsp;pm; submit on ELMS.</p></div><span class="act"><a class="btn" href="assignments/assignment-1.pdf" aria-label="Assignment 1, PDF">PDF</a></span></li>
 </ol>
+</details>
 </div>
 <footer><div class="page">
   <div class="cols">
@@ -220,5 +277,14 @@ footer .end{margin:40px 0 0;font-size:15px;line-height:21px;color:rgba(255,255,2
   </div>
   <p class="end">Department of Computer Science and Engineering, United International University.</p>
 </div></footer>
+<script>
+// A link to a part of the mid-term resources opens them first.
+function openFold(){
+  var id=decodeURIComponent(location.hash.slice(1)),el=id&&document.getElementById(id),f=document.getElementById("mid-term");
+  if(el&&f.contains(el)){f.open=true;el.scrollIntoView()}
+}
+addEventListener("hashchange",openFold);openFold();
+document.querySelector('.nav a[href="#mid-term"]').addEventListener("click",function(){document.getElementById("mid-term").open=true});
+</script>
 </body>
 </html>
